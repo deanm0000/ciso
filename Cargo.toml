@@ -1,0 +1,13 @@
+[package]
+name = "ciso"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.103"
+arrow = "59.0.0"
+datafusion = { version = "54.0.0", features = ["datetime_expressions"] }
+reqwest = "0.13.4"
+tempfile = "3.27.0"
+tokio = { version = "1.52.3", features = ["full"] }
+zip = "8.6.0"

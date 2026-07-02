@@ -1,0 +1,167 @@
+{
+    "prices": {
+        "energy_prices": {
+            "locational_marginal_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "endpoint": "GroupZip",
+                    "group_id": "DAM_LMP_GRP",
+                    "version": 12,
+                    "resultformat": 6
+                },
+                "others": [
+                    "startdatetime"
+                ]
+            },
+            "scheduling_point/tie_combination_locational_marginal_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "endpoint": "GroupZip",
+                    "group_id": "DAM_SPTIE_LMP_GRP",
+                    "version": 4,
+                    "resultformat": 6
+                },
+                "others": [
+                    "startdatetime"
+                ]
+            },
+            "interval_locational_marginal_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "endpoint": "GroupZip",
+                    "group_id": "RTM_LMP_GRP",
+                    "version": 3,
+                    "resultformat": 6
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+            "interval/tie_combination_locational_marginal_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "endpoint": "GroupZip",
+                    "group_id": "RTD_SPTIE_LMP_GRP",
+                    "version": 5,
+                    "resultformat": 6
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+            "hasp_locational_marginal_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "endpoint": "GroupZip",
+                    "group_id": "HASP_LMP_GRP",
+                    "version": 3,
+                    "resultformat": 6
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+            "fmm_locational_marginal_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "endpoint": "GroupZip",
+                    "group_id": "RTPD_LMP_GRP",
+                    "version": 3,
+                    "resultformat": 6
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+            "reference_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "groupid": "CB_REF_PRC_GRP",
+                    "resultformat": "6",
+                    "version": "3"
+                },
+                "others": [
+                    "startdatetime"
+                ]
+            },
+            "contingency_dispatch_lmp": {
+                "query": "SingleZip",
+                "params": {
+                    "resultformat": "6",
+                    "queryname": "PRC_CD_INTVL_LMP",
+                    "version": "1",
+                    "market_run_id": "RTM",
+                    "grp_type": "ALL"
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+            "contingency_dispatch_sched_tie_combo_lmp": {
+                "query": "SingleZip",
+                "params": {
+                    "resultformat": "6",
+                    "queryname": "PRC_CD_SPTIE_LMP",
+                    "version": "4",
+                    "market_run_id": "RTM",
+                    "grp_type": "ALL"
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+            "hourly_rtm_lap_prices": {
+                "query": "GroupZip",
+                "params": {
+                    "groupid": "RTM_LAP_GRP",
+                    "resultformat": "6",
+                    "version": "6"
+                },
+                "others": [
+                    "startdatetime"
+                ]
+            },
+            "hourly_energy_shaping_factor_dam": {
+                "query": "GroupZip",
+                "params": {
+                    "version": "12",
+                    "resultformat": "6",
+                    "groupid": "DAM_HRLY_ENE_SHAPING_FCTR_GRP"
+                },
+                "others": [
+                    "startdatetime"
+                ]
+            },
+            "hourly_energy_shaping_factor_rtm": {
+                "query": "GroupZip",
+                "params": {
+                    "version": "12",
+                    "resultformat": "6",
+                    "groupid": "RTM_HRLY_ENE_SHAPING_FCTR_GRP"
+                },
+                "others": [
+                    "startdatetime"
+                ]
+            },
+            "flexible_ramping_nodal_prices_rtd": {
+                "query": "GroupZip",
+                "params": {
+                    "resultformat": "6",
+                    "version": "14",
+                    "groupid": "RTD_FLEX_RAMP_NODAL_PRC_GRP"
+                },
+                "others": [
+                    "startdatetime",
+                    "enddatetime"
+                ]
+            },
+"flexible_ramping_nodal_prices_rtpd": {"query": "GroupZip", "params": {"resultformat": "6", "version": "14", "groupid": "RTPD_FLEX_RAMP_NODAL_PRC_GRP"}, "others": ["startdatetime", "enddatetime"]}
+        }
+    }
+}
